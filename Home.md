@@ -1,5 +1,18 @@
 Restitutio manualul-radioamatorului wiki!
 
+- [Introducere](#introducere)
+- [Input](#input)
+- [Output](#output)
+  - [Ecuații și formule](#ecua%C8%9Bii-%C8%99i-formule)
+    - [Exemple](#exemple)
+      - [Sintaxa Markdown](#sintaxa-markdown)
+      - [Sintaxa Markdown + HTML](#sintaxa-markdown--html)
+  - [Reprezentări 2D](#reprezent%C4%83ri-2d)
+    - [Exemple](#exemple-1)
+  - [Reprezentări 3D](#reprezent%C4%83ri-3d)
+  - [Imagini foto sau desene cu conținut non-vectorizabil](#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
+    - [Exemple](#exemple-2)
+
 # Introducere
 
 Proiectul își propune reconstrucția unui manual tehnic. Din punct de vedere structural un manual tehnic este un ansamblu compus din următoarele elemente:
@@ -45,10 +58,6 @@ Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate real
 <p align="center">
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_01.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 </p>
-
-## Redesenare diagrame/scheme
-
-Pentru început vom prelua imaginile în format bitmap din scanări. În final imaginile bitmap vor fi refăcute în format vectorial svg.
 
 ## Reprezentări 2D
 

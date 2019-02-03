@@ -1,5 +1,11 @@
 > Oricine dorește să fie de ajutor, e binevenit!
 
+- [Înainte de toate](#%C3%AEnainte-de-toate)
+- [Vreau doar să semnalez greșeli](#vreau-doar-s%C4%83-semnalez-gre%C8%99eli)
+- [Vreau să particip cu conținut](#vreau-s%C4%83-particip-cu-con%C8%9Binut)
+  - [Cum? Pe scurt...](#cum-pe-scurt)
+  - [Cum? Detaliat, detaliat, detaliat](#cum-detaliat-detaliat-detaliat)
+
 # Înainte de toate
 
 1. Fă-ți un cont pe Github. E gratuit!
