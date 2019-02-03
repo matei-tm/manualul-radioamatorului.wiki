@@ -23,3 +23,7 @@ Cu o traducere aproximativă, plină de neologisme și argou IT-istic
 4. Fă modificările necesare, scrie un comentariu consistent și concludent pentru **commit**-uri. 
 5. **Push**-uiește în repo-ul origin.
 6. Creează un nou **Pull Request** (PR) în GitHub.
+
+## Cum? Detaliat, detaliat, detalia
+
+Todo, todo, todo
