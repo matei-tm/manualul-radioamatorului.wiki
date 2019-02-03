@@ -29,21 +29,21 @@ Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate real
 #### Sintaxa Markdown
 
 ```
-[MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/fig_02.svg)
+[MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_02.svg)
 ```
 
-![MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/equations/partea_01/capitolul_01/fig_02.svg)
+![MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_02.svg)
 
 #### Sintaxa Markdown + HTML
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/fig_01.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_01.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 </p>
 ```
 
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/fig_01.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_01.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 </p>
 
 ## Redesenare diagrame/scheme
