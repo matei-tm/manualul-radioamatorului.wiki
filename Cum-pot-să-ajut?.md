@@ -24,6 +24,6 @@ Cu o traducere aproximativă, plină de neologisme și argou IT-istic
 5. **Push**-uiește în repo-ul origin.
 6. Creează un nou **Pull Request** (PR) în GitHub.
 
-## Cum? Detaliat, detaliat, detalia
+## Cum? Detaliat, detaliat, detaliat
 
 Todo, todo, todo
