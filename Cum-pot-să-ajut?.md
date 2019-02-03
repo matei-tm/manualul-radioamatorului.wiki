@@ -11,7 +11,10 @@
 
 # Vreau să particip cu conținut
 
-## Pe scurt
+Dacă vrei să participi cu conținut, atunci asigură-te că există un "issue" deschis, în a cărui rezolvare poți să contribui. Dacă nu există unul, atunci deschide tu unul în care să menționezi ce dorești să schimbi/rezolvi/contribui.
+
+## Cum? Pe scurt...
+
 Cu o traducere aproximativă, plină de neologisme și argou IT-istic
 
 1. **Fork**-uiește proiectul în contul tău de github. **Clone**-ază local o copie de lucru.
