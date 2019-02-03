@@ -60,10 +60,17 @@ Schemele sau diagramele vor fi în final în format vectorial svg. Un bun editor
 <p align="center">
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/src/final/capitol1_fig1.svg" alt="capitol 1 figura 1" />
 </p>
+<p align="center">
+ <i>Fig. 1</i>
+</p>
 ```
 
 <p align="center">
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/src/final/capitol1_fig1.svg" alt="capitol 1 figura 1" />
+</p>
+<p align="center">
+ <i>Fig. 1</i>
+</p>
 
 ## Reprezentări 3D
 
@@ -79,8 +86,16 @@ Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite
 <p align="center">
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/images/partea_01/capitolul_01/fig_0004.png" alt="capitol 1 figura 1" />
 </p>
+<p align="center">
+ <i>Fig. 4</i>
+</p>
 ```
 
 <p align="center">
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/images/partea_01/capitolul_01/fig_0004.png" alt="capitol 1 figura 1" />
+</p>
+<p align="center">
+ <i>Fig. 4</i>
+</p>
+
 
