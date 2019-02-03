@@ -19,7 +19,7 @@ folderul [output/DOCUMENT.md](https://github.com/matei-tm/manualul-radioamatorul
 
 ## Capitole și subcapitole
 
-Fiecare tip de conținut (text/2d/3d/foto) din parte/capitol/subcapitol se "dezvoltă" în folderul [output](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output) în containerul aferent.
+Fiecare tip de conținut (text/ecuatii/2d/3d/foto) din parte/capitol/subcapitol se "dezvoltă" în folderul [output](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output) în subfolderul aferent.
 
 ## Textul
 Textul se modifică în [output/DOCUMENT-X-YY.md] unde:
