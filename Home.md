@@ -1,16 +1,32 @@
 Restitutio manualul-radioamatorului wiki!
 
-# Ghid rapid markdown 
+# Introducere
 
-https://markdown-guide.readthedocs.io/en/latest/basics.html
+Proiectul își propune reconstrucția unui manual tehnic. Din punct de vedere structural un manual tehnic este un ansamblu compus din următoarele elemente:
 
-# Ecuații și formule
+1. Cuprins
+2. Text formatat în paragrafe cu diferite stiluri
+3. Ecuații (formule)
+4. Reprezentări 2D (grafice, diagrame, scheme etc.)
+5. Reprezentări 3D (ansambluri, subansambluri, repere etc.)
+6. Imagini foto sau desene cu conținut non-vectorizabil
+
+# Input
+
+Pentru input se vor accepta unul sau mai multe documente în format electronic non-vectorizat (scanare primară). În acest fel avem garanția că există niște copii de referință pentru revizuire modificări. E posibil ca un singur document să nu conțină toată informația (cauze: erori scanare, eroare umana, erori generare document post-scanare).
+
+# Output
+
+Pentru simplitate, outputul proiectului va fi text în format Markdown (GitHub Flavored Markdown). 
+Pentru mai multe detalii referitoare la sintaxa Markdown vezi [https://github.com/matei-tm/manualul-radioamatorului/wiki/Sintaxa-Markdown](https://github.com/matei-tm/manualul-radioamatorului/wiki/Sintaxa-Markdown)
+
+## Ecuații și formule
 
 Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate realiza cu ajutorul [https://www.codecogs.com/latex/eqneditor.php](https://www.codecogs.com/latex/eqneditor.php). Se salveaza în format svg și se plasează în folderul equations
 
-## Exemple
+### Exemple
 
-### Sintaxa Markdown
+#### Sintaxa Markdown
 
 ```
 [MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/equation-ch01-02-02.svg)
@@ -18,7 +34,7 @@ Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate real
 
 ![MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/equation-ch01-02-02.svg)
 
-### Sintaxa Markdown + HTML
+#### Sintaxa Markdown + HTML
 
 ```html
 <p align="center">
@@ -30,20 +46,15 @@ Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate real
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/equation-ch01-01.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 </p>
 
-# Redesenare diagrame/scheme
+## Redesenare diagrame/scheme
 
 Pentru început vom prelua imaginile în format bitmap din scanări. În final imaginile bitmap vor fi refăcute în format vectorial svg.
 
-## Reprezentare 2D
+## Reprezentări 2D
 
 Schemele sau diagramele vor fi în final în format vectorial svg. Un bun editor este Inkskape [https://inkscape.org/](https://inkscape.org/).
 
-## Reprezentare 3D
-
-Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD (Ex. Autodesk Inventor, AutoCAD etc). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/potentio-knob-1).
-
-
-## Exemple
+### Exemple
 
 ```html
 <p align="center">
@@ -53,3 +64,23 @@ Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD (Ex. Autodesk
 
 <p align="center">
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/src/final/capitol1_fig1.svg" alt="capitol 1 figura 1" />
+
+## Reprezentări 3D
+
+Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD (Ex. Autodesk Inventor, AutoCAD etc). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/potentio-knob-1).
+
+## Imagini foto sau desene cu conținut non-vectorizabil
+
+Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite logic cu tag img, iar plasarea fizică va fi în folderul output/images
+
+### Exemple
+
+```html
+<p align="center">
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/images/partea_01/capitolul_01/fig_0004.png" alt="capitol 1 figura 1" />
+</p>
+```
+
+<p align="center">
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/images/partea_01/capitolul_01/fig_0004.png" alt="capitol 1 figura 1" />
+
