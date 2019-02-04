@@ -54,7 +54,7 @@ Textul se modifică în [output/DOCUMENT-PARTEA_xx-CAPITOLUL_yy.md] unde:
 ### Utilizarea unui serviciu OCR
 
 Puteți utiliza un serviciu de recunoaștere optică a textului. Sunt nenumărate variante free online.
-Un exemplu poate fi [newocr.com]. Dacă doriți să folosiți acest serviciu, am creat un scurt tutorial (68s) fără pretenții ultra academice: 
+Un exemplu poate fi https://<i></i>newocr<i></i>.com. Dacă doriți să folosiți acest serviciu, am creat un scurt tutorial (68s) fără pretenții ultra academice: 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Ev1yZ7sI7Ww/0.jpg)](https://www.youtube.com/watch?v=Ev1yZ7sI7Ww) 
 
