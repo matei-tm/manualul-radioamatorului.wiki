@@ -1,0 +1,75 @@
+
+- [Unelte de editare](#unelte-de-editare)
+  - [Editare/Formatare text](#editareformatare-text)
+  - [Editare ecuații](#editare-ecua%C8%9Bii)
+  - [Editare reprezentări 2D](#editare-reprezent%C4%83ri-2d)
+- [Organizarea proiectului](#organizarea-proiectului)
+  - [Unde e documentul final?](#unde-e-documentul-final)
+  - [Capitole și subcapitole](#capitole-%C8%99i-subcapitole)
+  - [Textul](#textul)
+  - [Ecuații](#ecua%C8%9Bii)
+  - [Reprezentări 2D (grafice, diagrame, scheme etc.)](#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc)
+  - [Reprezentări 3D (ansambluri, subansambluri, repere etc.)](#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
+  - [Imagini foto sau desene cu conținut non-vectorizabil](#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
+- [Evoluție proiect](#evolu%C8%9Bie-proiect)
+  - [Redesenare diagrame/scheme](#redesenare-diagramescheme)
+
+# Unelte de editare
+
+## Editare/Formatare text
+
+Recomandăm [Visual Studio Code](https://code.visualstudio.com/download) cu plugin-uri:
+
+- Markdown All in One
+- GitLens
+
+## Editare ecuații
+
+Pentru uniformitate recomandăm editorul https://www.codecogs.com/latex/eqneditor.php.
+
+## Editare reprezentări 2D
+
+Inkskape [https://inkscape.org/](https://inkscape.org/). Este un editor svg open source.
+
+# Organizarea proiectului
+
+## Unde e documentul final?
+
+Documentul final e într-o stare de continuă schimbare. 
+Varianta curentă se găsește în 
+folderul [output/DOCUMENT.md](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/DOCUMENT.md)
+
+## Capitole și subcapitole
+
+Fiecare tip de conținut (text/2d/3d/foto) din parte/capitol/subcapitol se "dezvoltă" în folderul [output](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output) în containerul aferent.
+
+## Textul
+
+Textul se modifică în [output/DOCUMENT-PARTEA_xx-CAPITOLUL_yy.md] unde:
+
+- xx - partea X
+- yy - capitol YY
+
+## Ecuații
+
+[todo]
+
+## Reprezentări 2D (grafice, diagrame, scheme etc.)
+
+[todo]
+
+## Reprezentări 3D (ansambluri, subansambluri, repere etc.)
+
+[todo]
+
+## Imagini foto sau desene cu conținut non-vectorizabil
+
+[todo]
+
+# Evoluție proiect
+
+Conținutul subcapitolelor se poate dezvolta simultan.
+
+## Redesenare diagrame/scheme
+
+Pentru început vom prelua imaginile în format bitmap din scanări. În final imaginile bitmap vor fi refăcute în format vectorial svg.
