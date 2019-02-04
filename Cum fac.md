@@ -7,6 +7,7 @@
   - [Unde e documentul final?](#unde-e-documentul-final)
   - [Capitole și subcapitole](#capitole-%C8%99i-subcapitole)
   - [Textul](#textul)
+    - [Utilizarea unui serviciu OCR](#utilizarea-unui-serviciu-ocr)
   - [Ecuații](#ecua%C8%9Bii)
   - [Reprezentări 2D (grafice, diagrame, scheme etc.)](#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc)
   - [Reprezentări 3D (ansambluri, subansambluri, repere etc.)](#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
@@ -49,6 +50,13 @@ Textul se modifică în [output/DOCUMENT-PARTEA_xx-CAPITOLUL_yy.md] unde:
 
 - xx - partea X
 - yy - capitol YY
+  
+### Utilizarea unui serviciu OCR
+
+Puteți utiliza un serviciu de recunoaștere optică a textului. Sunt nenumărate variante free online.
+Un exemplu poate fi [newocr.com]. Dacă doriți să folosiți acest serviciu, am creat un scurt tutorial (68s) fără pretenții ultra academice: 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Ev1yZ7sI7Ww/0.jpg)](https://www.youtube.com/watch?v=Ev1yZ7sI7Ww) 
 
 ## Ecuații
 
