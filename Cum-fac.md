@@ -1,45 +1,37 @@
 
+- [Organizarea proiectului](#organizarea-proiectului)
+  - [Unde e documentul final?](#unde-e-documentul-final)
+  - [Capitole și subcapitole](#capitole-%C8%99i-subcapitole)
+  - [Denumirea fișierelor aferente ecuațiilor sau elementelor grafice](#denumirea-fi%C8%99ierelor-aferente-ecua%C8%9Biilor-sau-elementelor-grafice)
 - [Unelte de editare](#unelte-de-editare)
   - [Editare/Formatare text](#editareformatare-text)
   - [Editare ecuații](#editare-ecua%C8%9Bii)
   - [Editare reprezentări 2D](#editare-reprezent%C4%83ri-2d)
-- [Organizarea proiectului](#organizarea-proiectului)
-  - [Unde e documentul final?](#unde-e-documentul-final)
-  - [Capitole și subcapitole](#capitole-%C8%99i-subcapitole)
 - [Indicații de editare](#indica%C8%9Bii-de-editare)
   - [Textul](#textul)
     - [Utilizarea unui serviciu OCR](#utilizarea-unui-serviciu-ocr)
     - [Formatare exponenți](#formatare-exponen%C8%9Bi)
     - [Formatare indici inferiori](#formatare-indici-inferiori)
   - [Ecuații](#ecua%C8%9Bii)
+    - [Formatare](#formatare)
   - [Reprezentări 2D (grafice, diagrame, scheme etc.)](#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc)
   - [Reprezentări 3D (ansambluri, subansambluri, repere etc.)](#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
   - [Imagini foto sau desene cu conținut non-vectorizabil](#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
 - [Evoluție proiect](#evolu%C8%9Bie-proiect)
   - [Redesenare diagrame/scheme](#redesenare-diagramescheme)
 
-# Unelte de editare
-
-## Editare/Formatare text
-
-Recomandăm [Visual Studio Code](https://code.visualstudio.com/download) cu plugin-uri:
-
-- Markdown All in One
-- GitLens
-
-## Editare ecuații
-
-Pentru uniformitate recomandăm editorul https://www.codecogs.com/latex/eqneditor.php.
-
-## Editare reprezentări 2D
-
-Inkskape [https://inkscape.org/](https://inkscape.org/). Este un editor svg open source.
-
 # Organizarea proiectului
+
+Pentru început, să ne lămurim cu organizarea proiectului. Pentru o urmărire facilă și, eventual, pentru a putea ușor separa efortul în subproiecte propunem ca fiecare capitol să fie un agregat format dintr-un document cu ecuații, desene vectoriale și imagini. În acest scop, la startul fiecărui capitol YY din secțiunea XX, se vor adăuga în folderul output, următoarele:
+
+- un document cu denumirea *DOCUMENT-PARTEA_XX-CAPITOLUL_YY.md*
+- un director *drawings/partea_XX/capitolul_YY*
+- un director *equations/partea_XX/capitolul_YY*
+- un folder *images/partea_XX/capitolul_YY*
 
 ## Unde e documentul final?
 
-Documentul final e într-o stare de continuă schimbare. 
+Documentul final e într-o stare de continuă schimbare. Acesta este o însumare a documentelor parțiale ale capitolelor.
 Varianta curentă se găsește în 
 folderul [output/DOCUMENT.md](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/DOCUMENT.md)
 
@@ -70,8 +62,8 @@ project
 |   +-- equations
 |   |   +-- partea_01
 |   |       +-- capitolul_01
-|   |           |   equation_01.svg
-|   |           |   equation_02.svg
+|   |           |   equation_0001.svg
+|   |           |   equation_0002.svg
 |   |           |   ...
 |   |
 |   +-- images
@@ -83,6 +75,34 @@ project
 |
 +-- src
 ```
+
+## Denumirea fișierelor aferente ecuațiilor sau elementelor grafice
+
+Fișierele se vor denumi: 
+
+- fig_nnnn.svg - elemente grafice vectoriale pentru figura numărul nnn
+- equation_xxxx.svg - ecuația cu numărul xxxx
+- fig_yyyy.png - figura cu numărul yyyy în format non-vectorial png.
+
+Numerotarea se va face în ordine crescătoare. În cazul în care sunt mai mulți editori care generează conținut în același capitol, iar elementele grafice nu au o numerotare prealabilă, e posibil să apară conflicte de sincronizare a unor resurse cu aceeași denumire (fișiere denumite identic dar cu conținut diferit). Pe de o parte, aceste conflicte trebuie rezolvate local pe "branch-ul" de lucru al editorului, pe de altă parte "issue-urile" generatoare de conținut, care sunt pasibile unui astfel de efect, vor conține informații necesare evitării unor astfel de consecințe (în descrierea acestora, managerul de conținut va aloca intervale numerice în acest scop).
+
+
+# Unelte de editare
+
+## Editare/Formatare text
+
+Recomandăm [Visual Studio Code](https://code.visualstudio.com/download) cu plugin-uri:
+
+- Markdown All in One
+- GitLens
+
+## Editare ecuații
+
+Pentru uniformitate recomandăm editorul https://www.codecogs.com/latex/eqneditor.php.
+
+## Editare reprezentări 2D
+
+Inkskape [https://inkscape.org/](https://inkscape.org/). Este un editor svg open source.
 
 # Indicații de editare
 
@@ -124,7 +144,6 @@ Dioxidul de carbon se notează CO<sub>2</sub>
 Dioxidul de carbon se notează CO<sub>2</sub>
 ```
 
-
 ## Ecuații
 
 Ecuațiile vor fi definite în format svg. Pentru generarea acestora se va folosi serviciul online https://www.codecogs.com/latex/eqneditor.php. Un scurt tutorial (58s) este prezentat mai jos:
@@ -134,10 +153,14 @@ Ecuațiile vor fi definite în format svg. Pentru generarea acestora se va folos
 La inserarea ecuațiilor formatul Markdown este următorul:
 
 ```
-![MICROMPERUL(\mu A)=\frac{1}{1000000}A](equations/partea_01/capitolul_01/equation_03.svg)
+![MICROMPERUL(\mu A)=\frac{1}{1000000}A](equations/partea_01/capitolul_01/equation_0003.svg)
 ```
 
-![MICROMPERUL(\mu A)=\frac{1}{1000000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_03.svg)
+![MICROMPERUL(\mu A)=\frac{1}{1000000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_0003.svg)
+
+### Formatare 
+
+Ecuațiile vor conține în eticheta Markdown (între parantezele pătrate ```[]```), sintaxa Latex.
 
 ## Reprezentări 2D (grafice, diagrame, scheme etc.)
 
