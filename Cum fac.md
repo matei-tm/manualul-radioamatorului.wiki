@@ -127,7 +127,17 @@ Dioxidul de carbon se notează CO<sub>2</sub>
 
 ## Ecuații
 
-[todo]
+Ecuațiile vor fi definite în format svg. Pentru generarea acestora se va folosi serviciul online https://www.codecogs.com/latex/eqneditor.php. Un scurt tutorial (58s) este prezentat mai jos:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YiM2-50swfs/0.jpg)](https://www.youtube.com/watch?v=YiM2-50swfs) 
+
+La inserarea ecuațiilor formatul Markdown este următorul:
+
+```
+![MICROMPERUL(\mu A)=\frac{1}{1000000}A](equations/partea_01/capitolul_01/equation_03.svg)
+```
+
+![MICROMPERUL(\mu A)=\frac{1}{1000000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_03.svg)
 
 ## Reprezentări 2D (grafice, diagrame, scheme etc.)
 
