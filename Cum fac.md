@@ -6,6 +6,7 @@
 - [Organizarea proiectului](#organizarea-proiectului)
   - [Unde e documentul final?](#unde-e-documentul-final)
   - [Capitole și subcapitole](#capitole-%C8%99i-subcapitole)
+- [Indicații de editare](#indica%C8%9Bii-de-editare)
   - [Textul](#textul)
     - [Utilizarea unui serviciu OCR](#utilizarea-unui-serviciu-ocr)
   - [Ecuații](#ecua%C8%9Bii)
@@ -43,6 +44,45 @@ folderul [output/DOCUMENT.md](https://github.com/matei-tm/manualul-radioamatorul
 ## Capitole și subcapitole
 
 Fiecare tip de conținut (text/2d/3d/foto) din parte/capitol/subcapitol se "dezvoltă" în folderul [output](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output) în containerul aferent.
+
+De exemplu
+
+```
+project
+|   README.md
+|   ...
+|   
++-- input
++-- output
+|   |   DOCUMENT.md
+|   |   DOCUMENT-PARTEA_01-CAPITOLUL_01.md
+|   |   DOCUMENT-PARTEA_01-CAPITOLUL_02.md
+|   |   ...
+|   |
+|   +-- drawings
+|   |   +-- partea_01
+|   |       +-- capitolul_01
+|   |           |   fig_0001.svg
+|   |           |   ...
+|   |
+|   +-- equations
+|   |   +-- partea_01
+|   |       +-- capitolul_01
+|   |           |   equation_01.svg
+|   |           |   equation_02.svg
+|   |           |   ...
+|   |
+|   +-- images
+|       +-- partea_01
+|           +-- capitolul_01
+|               |   fig_0004.png
+|               |   ...
+|
+|
++-- src
+```
+
+# Indicații de editare
 
 ## Textul
 
