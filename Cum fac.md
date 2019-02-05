@@ -9,6 +9,8 @@
 - [Indicații de editare](#indica%C8%9Bii-de-editare)
   - [Textul](#textul)
     - [Utilizarea unui serviciu OCR](#utilizarea-unui-serviciu-ocr)
+    - [Formatare exponenți](#formatare-exponen%C8%9Bi)
+    - [Formatare indici inferiori](#formatare-indici-inferiori)
   - [Ecuații](#ecua%C8%9Bii)
   - [Reprezentări 2D (grafice, diagrame, scheme etc.)](#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc)
   - [Reprezentări 3D (ansambluri, subansambluri, repere etc.)](#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
@@ -90,13 +92,38 @@ Textul se modifică în [output/DOCUMENT-PARTEA_xx-CAPITOLUL_yy.md] unde:
 
 - xx - partea X
 - yy - capitol YY
-  
+
 ### Utilizarea unui serviciu OCR
 
 Puteți utiliza un serviciu de recunoaștere optică a textului. Sunt nenumărate variante free online.
 Un exemplu poate fi https://<i></i>newocr<i></i>.com. Dacă doriți să folosiți acest serviciu, am creat un scurt tutorial (68s) fără pretenții ultra academice: 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Ev1yZ7sI7Ww/0.jpg)](https://www.youtube.com/watch?v=Ev1yZ7sI7Ww) 
+
+### Formatare exponenți
+
+Pentru inserții de text care reprezintă cazuri izolate cu exponenți, puteri, indici superiori sau alte situații asemănătoare, în care nu este necesară o ecuație distinctă, se va folosi marcatorul **```<sup>```**.
+
+Exemplu:
+
+Energia sistemului este E = mc<sup>2</sup>
+
+```
+Energia sistemului este E = mc<sup>2</sup>
+```
+
+### Formatare indici inferiori
+
+Pentru inserții de text care reprezintă cazuri izolate cu indici inferiori sau alte situații asemănătoare, în care nu este necesară o ecuație distinctă, se va folosi marcatorul **```<sub>```**.
+
+Exemplu:
+
+Dioxidul de carbon se notează CO<sub>2</sub>
+
+```
+Dioxidul de carbon se notează CO<sub>2</sub>
+```
+
 
 ## Ecuații
 
