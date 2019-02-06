@@ -31,7 +31,7 @@ Pentru input se vor accepta unul sau mai multe documente în format electronic n
 # Output
 
 Pentru simplitate, outputul proiectului va fi text în format Markdown (GitHub Flavored Markdown). 
-Pentru mai multe detalii referitoare la sintaxa Markdown vezi [Sintaxa-Markdown](https://github.com/matei-tm/manualul-radioamatorului/wiki/Sintaxa-Markdown). 
+Pentru mai multe detalii referitoare la sintaxa Markdown vezi [Sintaxa-Markdown](1.-Ce-este-Markdown). 
 
 ## Ecuații și formule
 
