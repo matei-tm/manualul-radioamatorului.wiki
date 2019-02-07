@@ -52,7 +52,7 @@ cuprins
 |
 +-- introducere
 |
-+-- partea P{NN} [intăi, a doua, a treia ...]
++-- partea P{NN} [întâi, a doua, a treia ...]
 |   |
 |   +-- capitol C{XX} [Capitolul I, II, III, IV ...]
 |       |
