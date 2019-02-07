@@ -3,6 +3,8 @@ Restitutio manualul-radioamatorului wiki!
 - [Introducere](#introducere)
 - [Input](#input)
 - [Output](#output)
+  - [Cuprinsul](#cuprinsul)
+    - [Notarea elementelor care sunt singulare](#notarea-elementelor-care-sunt-singulare)
   - [Ecuații și formule](#ecua%C8%9Bii-%C8%99i-formule)
     - [Exemple](#exemple)
       - [Sintaxa Markdown](#sintaxa-markdown)
@@ -33,6 +35,49 @@ Pentru input se vor accepta unul sau mai multe documente în format electronic n
 Pentru simplitate, outputul proiectului va fi text în format Markdown (GitHub Flavored Markdown). 
 Pentru mai multe detalii referitoare la sintaxa Markdown vezi [Sintaxa-Markdown](1.-Ce-este-Markdown). 
 
+## Cuprinsul
+
+Cuprinsul, într-o abordare top-to-bottom va fi primul element care va fi generat. Într-o formulă general aplicabilă, vom considera conținutul unui document tehnic ca fiind format din următoarele elemente: 
+
+- introducere
+- parte
+- capitol
+- subcapitol
+- secțiune
+
+Ierarhic, elementele de mai sus, pot fi reprezentate în felul următor:
+
+```
+cuprins
+|
++-- introducere
+|
++-- partea P{NN} [intăi, a doua, a treia ...]
+|   |
+|   +-- capitol C{XX} [Capitolul I, II, III, IV ...]
+|       |
+|       +-- subcapitol S{AA} [A, B, C, D ...]
+|           |
+|           +-- secțiune T{nn} [1, 2, 3 ...]
+|
++-- 
+```
+
+### Notarea elementelor care sunt singulare
+
+În cazul în care un element, la același nivel ierarhic, nu are alte elemente de același rang, notația acestuia se va face cu ```<!-- X. -->```, unde **X** este indexul elementului, conform exemplului de mai jos:
+
+```Markdown
+## Capitolul V
+
+### <!-- A. -->Aparate electroacustice
+
+#### 1. Aparate pentru transformarea undelor sonore în curenți de audiofrecvență
+#### 2. Aparate pentru convertirea curenților de audiofrecvență în unde sonore
+
+## Capitolul VI
+```
+
 ## Ecuații și formule
 
 Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate realiza cu ajutorul [https://www.codecogs.com/latex/eqneditor.php](https://www.codecogs.com/latex/eqneditor.php). Se salveaza în format svg și se plasează în folderul equations
@@ -41,7 +86,7 @@ Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate real
 
 #### Sintaxa Markdown
 
-```
+```Markdown
 [MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_0002.svg)
 ```
 
