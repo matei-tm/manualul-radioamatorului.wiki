@@ -87,21 +87,21 @@ Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate real
 #### Sintaxa Markdown
 
 ```Markdown
-[MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_0002.svg)
+[MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_6c0c896837fa4f2bb4e69acc0e427c22.svg)
 ```
 
-![MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_0002.svg)
+![MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_6c0c896837fa4f2bb4e69acc0e427c22.svg)
 
 #### Sintaxa Markdown + HTML
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_0001.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_73b3f2215a134231a8a83c96422861a5.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 </p>
 ```
 
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equation_0001.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_73b3f2215a134231a8a83c96422861a5.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 </p>
 
 ## Reprezentări 2D
@@ -112,7 +112,7 @@ Schemele sau diagramele vor fi în final în format vectorial svg. Un bun editor
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/src/final/capitol1_fig1.svg" alt="capitol 1 figura 1" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/drawings/partea_01/capitolul_01/fig_0001.svg" alt="capitol 1 figura 1" />
 </p>
 <p align="center">
  <i>Fig. 1</i>
@@ -120,7 +120,7 @@ Schemele sau diagramele vor fi în final în format vectorial svg. Un bun editor
 ```
 
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/src/final/capitol1_fig1.svg" alt="capitol 1 figura 1" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/drawings/partea_01/capitolul_01/fig_0001.svg" alt="capitol 1 figura 1" />
 </p>
 <p align="center">
  <i>Fig. 1</i>
