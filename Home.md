@@ -14,6 +14,7 @@ Restitutio manualul-radioamatorului wiki!
   - [Reprezentări 3D](#reprezent%C4%83ri-3d)
   - [Imagini foto sau desene cu conținut non-vectorizabil](#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
     - [Exemple](#exemple-2)
+- [Cerințe preliminare](#cerin%C8%9Be-preliminare)
 
 # Introducere
 
@@ -33,7 +34,7 @@ Pentru input se vor accepta unul sau mai multe documente în format electronic n
 # Output
 
 Pentru simplitate, outputul proiectului va fi text în format Markdown (GitHub Flavored Markdown). 
-Pentru mai multe detalii referitoare la sintaxa Markdown vezi [Sintaxa-Markdown](1.-Ce-este-Markdown). 
+Pentru mai multe detalii referitoare la sintaxa Markdown vezi [Sintaxa-Markdown](1.a-Ce-este-Markdown). 
 
 ## Cuprinsul
 
@@ -80,7 +81,9 @@ cuprins
 
 ## Ecuații și formule
 
-Ecuațiile și formulele vor fi în format svg. Generarea acestora se poate realiza cu ajutorul [https://www.codecogs.com/latex/eqneditor.php](https://www.codecogs.com/latex/eqneditor.php). Se salveaza în format svg și se plasează în folderul equations
+Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul LaTeX. Nu în mod direct, deoarece GitHub nu are (încă) suport direct pentru sintaxa LaTeX. Ecuațiile și formulele vor fi în format svg. Generarea acestora se va realiza cu ajutorul [https://www.codecogs.com/latex/eqneditor.php](https://www.codecogs.com/latex/eqneditor.php). Se salveaza în format svg și se plasează în folderul equations
+
+> Pentru mai multe detalii referitoare la sintaxa LaTeX vezi [1.b Ce este LaTeX](1.b-Ce-este-LaTeX). 
 
 ### Exemple
 
@@ -152,4 +155,10 @@ Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite
  <i>Fig. 4</i>
 </p>
 
+# Cerințe preliminare
 
+Dacă vrei să ne ajuți, vezi mai departe
+
+- [1.a-Ce-este-Markdown](1.a-Ce-este-Markdown)
+- [1.b-Ce-este-LaTeX](1.b-Ce-este-LaTeX)
+- [1.c-Ce-unelte-folosesc](1.c-Ce-unelte-folosesc)
