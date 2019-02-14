@@ -109,7 +109,10 @@ Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul 
 
 ## Reprezentări 2D
 
-Schemele sau diagramele vor fi în final în format vectorial svg. Un bun editor este Inkskape [https://inkscape.org/](https://inkscape.org/).
+Schemele sau diagramele vor fi în final în format vectorial svg. În funcție de tipul elementelor grafice se pot folosi:
+
+- FreeCAD - desen tehnic [https://www.freecadweb.org/](https://www.freecadweb.org/)
+- Inkskape - desen artistic [https://inkscape.org/](https://inkscape.org/).
 
 ### Exemple
 
