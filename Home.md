@@ -131,7 +131,7 @@ Schemele sau diagramele vor fi în final în format vectorial svg. Un bun editor
 
 ## Reprezentări 3D
 
-Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD (Ex. Autodesk Inventor, AutoCAD etc). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/potentio-knob-1).
+Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD open source (Ex. FreeCAD). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
 
 ## Imagini foto sau desene cu conținut non-vectorizabil
 
