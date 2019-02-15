@@ -136,6 +136,25 @@ Schemele sau diagramele vor fi în final în format vectorial svg. În funcție 
 
 Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD open source (Ex. FreeCAD). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
 
+Exemple
+
+```html
+<p align="center">
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/drawings/partea_01/capitolul_01/fig_0004.svg" alt="capitol 1 figura 4" />
+</p>
+<p align="center">
+ <i>Fig. 4</i>
+</p>
+```
+
+
+<p align="center">
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/drawings/partea_01/capitolul_01/fig_0004.svg" alt="capitol 1 figura 4" />
+</p>
+<p align="center">
+ <i>Fig. 4</i>
+</p>
+
 ## Imagini foto sau desene cu conținut non-vectorizabil
 
 Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite logic cu tag img, iar plasarea fizică va fi în folderul output/images
