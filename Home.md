@@ -5,20 +5,22 @@ Restitutio manualul-radioamatorului wiki!
 - [Output](#output)
   - [Cuprinsul](#cuprinsul)
     - [Notarea elementelor care sunt singulare](#notarea-elementelor-care-sunt-singulare)
-  - [Ecuații și formule](#ecua%C8%9Bii-%C8%99i-formule)
-    - [Exemple](#exemple)
-      - [Sintaxa Markdown](#sintaxa-markdown)
-      - [Sintaxa Markdown + HTML](#sintaxa-markdown--html)
-  - [Reprezentări 2D](#reprezent%C4%83ri-2d)
-    - [Exemple](#exemple-1)
-  - [Reprezentări 3D](#reprezent%C4%83ri-3d)
-  - [Imagini foto sau desene cu conținut non-vectorizabil](#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
-    - [Exemple](#exemple-2)
+  - [Conținutul tehnic](#con%C8%9Binutul-tehnic)
+    - [Expresii matematice](#expresii-matematice)
+      - [Exemple](#exemple)
+        - [Sintaxa Markdown](#sintaxa-markdown)
+        - [Sintaxa Markdown + HTML](#sintaxa-markdown--html)
+    - [Reprezentări 2D](#reprezent%C4%83ri-2d)
+      - [Exemple](#exemple-1)
+    - [Reprezentări 3D](#reprezent%C4%83ri-3d)
+      - [Exemple](#exemple-2)
+    - [Imagini foto sau desene cu conținut non-vectorizabil](#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
+      - [Exemple](#exemple-3)
 - [Cerințe preliminare](#cerin%C8%9Be-preliminare)
 
 # Introducere
 
-Proiectul își propune reconstrucția unui manual tehnic. Din punct de vedere structural un manual tehnic este un ansamblu compus din următoarele elemente:
+Proiectul își propune reconstrucția unui manual tehnic.Din punct de vedere structural, un manual tehnic este un ansamblu compus din următoarele elemente:
 
 1. Cuprins
 2. Text formatat în paragrafe cu diferite stiluri
@@ -79,15 +81,26 @@ cuprins
 ## Capitolul VI
 ```
 
-## Ecuații și formule
+## Conținutul tehnic
+
+Conținutul oricărui manual tehnic este compus din:
+
+- text simplu
+- tabele
+- expresii matematice (ecuații și formule)
+- elemente grafice 2D (grafice, scheme, desene)
+- elemente grafice 3D
+- imagini foto sau capturi raster (bitmap)
+
+### Expresii matematice
 
 Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul LaTeX. Nu în mod direct, deoarece GitHub nu are (încă) suport direct pentru sintaxa LaTeX. Ecuațiile și formulele vor fi în format svg. Generarea acestora se va realiza cu ajutorul [https://www.codecogs.com/latex/eqneditor.php](https://www.codecogs.com/latex/eqneditor.php). Se salveaza în format svg și se plasează în folderul equations
 
 > Pentru mai multe detalii referitoare la sintaxa LaTeX vezi [1.b Ce este LaTeX](1.b-Ce-este-LaTeX). 
 
-### Exemple
+#### Exemple
 
-#### Sintaxa Markdown
+##### Sintaxa Markdown
 
 ```Markdown
 [MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_6c0c896837fa4f2bb4e69acc0e427c22.svg)
@@ -95,7 +108,7 @@ Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul 
 
 ![MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_6c0c896837fa4f2bb4e69acc0e427c22.svg)
 
-#### Sintaxa Markdown + HTML
+##### Sintaxa Markdown + HTML
 
 ```html
 <p align="center">
@@ -107,14 +120,16 @@ Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul 
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_73b3f2215a134231a8a83c96422861a5.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 </p>
 
-## Reprezentări 2D
+> Vezi și [3.-Cum-fac#expresii-matematice](3.-Cum-fac#expresii-matematice)
+
+### Reprezentări 2D
 
 Schemele sau diagramele vor fi în final în format vectorial svg. În funcție de tipul elementelor grafice se pot folosi:
 
 - FreeCAD - desen tehnic [https://www.freecadweb.org/](https://www.freecadweb.org/)
 - Inkskape - desen artistic [https://inkscape.org/](https://inkscape.org/).
 
-### Exemple
+#### Exemple
 
 ```html
 <p align="center">
@@ -132,11 +147,11 @@ Schemele sau diagramele vor fi în final în format vectorial svg. În funcție 
  <i>Fig. 1</i>
 </p>
 
-## Reprezentări 3D
+### Reprezentări 3D
 
 Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD open source (Ex. FreeCAD). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
 
-Exemple
+#### Exemple
 
 ```html
 <p align="center">
@@ -155,11 +170,11 @@ Exemple
  <i>Fig. 4</i>
 </p>
 
-## Imagini foto sau desene cu conținut non-vectorizabil
+### Imagini foto sau desene cu conținut non-vectorizabil
 
 Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite logic cu tag img, iar plasarea fizică va fi în folderul output/images
 
-### Exemple
+#### Exemple
 
 ```html
 <p align="center">
