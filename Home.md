@@ -130,7 +130,7 @@ Permite redactarea rapidă a listelor:
 
 Formatarea **Markdown** permite editarea rapidă a unui tabel.
 
-|Denumirea materialului| Constanta</br>dielectrică</br>(ɛ)  |
+|Denumirea materialului| Constanta dielectrică (ɛ)  |
 |---|---|
 |Hârtie bachelizată | 5,5  |
 | Bachelită presată | 5,5  | 
