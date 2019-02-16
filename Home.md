@@ -192,7 +192,7 @@ Schemele sau diagramele vor fi, în final, în format vectorial svg. În funcți
 - Fritzing - prototipuri electronice [http://fritzing.org/home/](http://fritzing.org/home/)
 - LibreCAD - desen tehnic 2D [https://librecad.org/](https://librecad.org/)
 
-> Vezi și [3.-Cum-fac#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc](3.-Cum-fac#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc)
+> Vezi și [3.-Cum-fac#reprezentări-2d-grafice-diagrame-scheme-etc](3.-Cum-fac#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc)
 
 #### Exemple
 
@@ -216,7 +216,7 @@ Schemele sau diagramele vor fi, în final, în format vectorial svg. În funcți
 
 Imaginile cu echipamente 3D vor fi desenate în FreeCAD, o aplicație CAD open source ([https://www.freecadweb.org/](https://www.freecadweb.org/)). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
 
-> Vezi și [3.-Cum-fac#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc](3.-Cum-fac#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
+> Vezi și [3.-Cum-fac#reprezentări-3d-ansambluri-subansambluri-repere-etc](3.-Cum-fac#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
 
 #### Exemple
 
@@ -240,7 +240,7 @@ Imaginile cu echipamente 3D vor fi desenate în FreeCAD, o aplicație CAD open s
 
 Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite logic cu tag img, iar plasarea fizică va fi în folderul output/images
 
-> Vezi și [3.-Cum-fac#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil](3.-Cum-fac#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
+> Vezi și [3.-Cum-fac#imagini-foto-sau-desene-cu-conținut-non-vectorizabil](3.-Cum-fac#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
 
 #### Exemple
 
