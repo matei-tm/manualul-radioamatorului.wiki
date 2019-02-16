@@ -24,7 +24,8 @@ Restitutio manualul-radioamatorului wiki!
 
 # Introducere
 
-Proiectul își propune reconstrucția unui manual tehnic.Din punct de vedere structural, un manual tehnic este un ansamblu compus din următoarele elemente:
+Proiectul își propune reconstrucția (cu un pic de imaginație putem citi "construcția generică") unui manual tehnic. Toate uneltele de lucru, pe care le propunem, sunt exclusiv open source și pot fi utilizate fără restricții în contextul acestui proiect care este, de asemenea, open source.  
+Din punct de vedere structural, un manual tehnic este un ansamblu compus din următoarele elemente:
 
 1. Cuprins
 2. Text formatat în paragrafe cu diferite stiluri
@@ -173,22 +174,25 @@ Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul 
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_73b3f2215a134231a8a83c96422861a5.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_73b3f2215a134231a8a83c96422861a5.svg" alt="Z=\sqrt{R^{2}+\left ( L_{\omega}-\frac{1}{C_{\omega}} \right )^{2}}" />
 </p>
 ```
 
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_73b3f2215a134231a8a83c96422861a5.svg" alt="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+ <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_73b3f2215a134231a8a83c96422861a5.svg" alt="Z=\sqrt{R^{2}+\left ( L_{\omega}-\frac{1}{C_{\omega}} \right )^{2}}" />
 </p>
 
 > Vezi și [3.-Cum-fac#expresii-matematice](3.-Cum-fac#expresii-matematice)
 
 ### Reprezentări 2D
 
-Schemele sau diagramele vor fi în final în format vectorial svg. În funcție de tipul elementelor grafice se pot folosi:
+Schemele sau diagramele vor fi, în final, în format vectorial svg. În funcție de tipul elementelor grafice, se pot folosi:
 
-- FreeCAD - desen tehnic [https://www.freecadweb.org/](https://www.freecadweb.org/)
-- Inkskape - desen artistic [https://inkscape.org/](https://inkscape.org/).
+- Inkskape - desenare generală [https://inkscape.org/](https://inkscape.org/).
+- Fritzing - prototipuri electronice [http://fritzing.org/home/](http://fritzing.org/home/)
+- LibreCAD - desen tehnic 2D [https://librecad.org/](https://librecad.org/)
+
+> Vezi și [https://github.com/matei-tm/manualul-radioamatorului/wiki/3.-Cum-fac#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc](https://github.com/matei-tm/manualul-radioamatorului/wiki/3.-Cum-fac#reprezent%C4%83ri-2d-grafice-diagrame-scheme-etc)
 
 #### Exemple
 
@@ -210,7 +214,9 @@ Schemele sau diagramele vor fi în final în format vectorial svg. În funcție 
 
 ### Reprezentări 3D
 
-Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD open source (Ex. FreeCAD). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
+Imaginile cu echipamente 3D vor fi desenate în FreeCAD, o aplicație CAD open source ([https://www.freecadweb.org/](https://www.freecadweb.org/)). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
+
+> Vezi și [https://github.com/matei-tm/manualul-radioamatorului/wiki/3.-Cum-fac#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc](https://github.com/matei-tm/manualul-radioamatorului/wiki/3.-Cum-fac#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
 
 #### Exemple
 
@@ -223,7 +229,6 @@ Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD open source (
 </p>
 ```
 
-
 <p align="center">
  <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/drawings/partea_01/capitolul_01/fig_0004.svg" alt="capitol 1 figura 4" />
 </p>
@@ -234,6 +239,8 @@ Imaginile cu echipamente 3D pot fi desenate într-o aplicație CAD open source (
 ### Imagini foto sau desene cu conținut non-vectorizabil
 
 Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite logic cu tag img, iar plasarea fizică va fi în folderul output/images
+
+> Vezi și [https://github.com/matei-tm/manualul-radioamatorului/wiki/3.-Cum-fac#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil](https://github.com/matei-tm/manualul-radioamatorului/wiki/3.-Cum-fac#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
 
 #### Exemple
 
