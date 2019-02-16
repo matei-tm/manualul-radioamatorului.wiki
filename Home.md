@@ -128,23 +128,30 @@ Permite redactarea rapidă a listelor:
 
 ### Tabele
 
-Formatarea **Markdown** permite editarea rapidă a unui tabel.
+Formatarea **Markdown** permite editarea rapidă a unui tabel. 
 
-|Denumirea materialului| Constanta dielectrică (ɛ)  |
-|---|---|
-|Hârtie bachelizată | 5,5  |
-| Bachelită presată | 5,5  | 
-| Cuarț topit | 4,2  |  
+> Vezi și [https://help.github.com/articles/organizing-information-with-tables/](https://help.github.com/articles/organizing-information-with-tables/)
 
 #### Exemplu
 
+Sintaxa
+ 
 ```markdown
-|Denumirea materialului| Constanta</br>dielectrică</br>(ɛ)  |
-|---|---|
+|Denumirea materialului| Constanta dielectrică (ɛ)  |
+|---|---:|
 |Hârtie bachelizată | 5,5  |
 | Bachelită presată | 5,5  | 
 | Cuarț topit | 4,2  | 
 ```
+
+Afișare
+
+|Denumirea materialului| Constanta dielectrică (ɛ)  |
+|---|---:|
+|Hârtie bachelizată | 5,5  |
+| Bachelită presată | 5,5  | 
+| Cuarț topit | 4,2  |  
+
 
 ### Expresii matematice
 
