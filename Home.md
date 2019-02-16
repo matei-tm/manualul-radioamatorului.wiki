@@ -6,6 +6,10 @@ Restitutio manualul-radioamatorului wiki!
   - [Cuprinsul](#cuprinsul)
     - [Notarea elementelor care sunt singulare](#notarea-elementelor-care-sunt-singulare)
   - [Conținutul tehnic](#con%C8%9Binutul-tehnic)
+    - [Textul](#textul)
+      - [Exemplu](#exemplu)
+    - [Tabele](#tabele)
+      - [Exemplu](#exemplu-1)
     - [Expresii matematice](#expresii-matematice)
       - [Exemple](#exemple)
         - [Sintaxa Markdown](#sintaxa-markdown)
@@ -91,6 +95,56 @@ Conținutul oricărui manual tehnic este compus din:
 - elemente grafice 2D (grafice, scheme, desene)
 - elemente grafice 3D
 - imagini foto sau capturi raster (bitmap)
+
+### Textul
+
+Formatarea **Markdown** este suficient de *flexibilă* pentru a satisface cerințele de tehnoredactare primară.
+
+----
+
+Permite redactarea rapidă a listelor:
+
+- simple
+- numerotate
+  1. unu
+  2. doi
+
+#### Exemplu
+
+```markdown
+Formatarea **Markdown** este suficient de *flexibilă* pentru a satisface cerințele de tehnoredactare primară.
+
+----
+
+Permite redactarea rapidă a listelor:
+
+- simple
+- numerotate
+  1. unu
+  2. doi 
+
+#### Exemplu   
+```
+
+### Tabele
+
+Formatarea **Markdown** permite editarea rapidă a unui tabel.
+
+|Denumirea materialului| Constanta</br>dielectrică</br>(ɛ)  |
+|---|---|
+|Hârtie bachelizată | 5,5  |
+| Bachelită presată | 5,5  | 
+| Cuarț topit | 4,2  |  
+
+#### Exemplu
+
+```markdown
+|Denumirea materialului| Constanta</br>dielectrică</br>(ɛ)  |
+|---|---|
+|Hârtie bachelizată | 5,5  |
+| Bachelită presată | 5,5  | 
+| Cuarț topit | 4,2  | 
+```
 
 ### Expresii matematice
 
