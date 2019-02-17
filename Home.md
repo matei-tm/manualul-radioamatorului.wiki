@@ -27,9 +27,13 @@ Restitutio manualul-radioamatorului wiki!
 Proiectul își propune reconstrucția (cu un pic de imaginație putem citi "construcția generică") unui manual tehnic. Toate uneltele de lucru, pe care le propunem, sunt exclusiv open source și pot fi utilizate fără restricții în contextul acestui proiect care este, de asemenea, open source.  
 Din punct de vedere structural, un manual tehnic este un ansamblu compus din următoarele elemente:
 
-1. Cuprins
-2. Text formatat în paragrafe cu diferite stiluri
-3. Ecuații (formule)
+1. Cuprinsul
+2. Conținutul tehnic
+
+Conținutul este organizat în:
+1. Text formatat în paragrafe cu diferite stiluri
+2. Tabele
+3. Expresii matematice (formule, ecuații)
 4. Reprezentări 2D (grafice, diagrame, scheme etc.)
 5. Reprezentări 3D (ansambluri, subansambluri, repere etc.)
 6. Imagini foto sau desene cu conținut non-vectorizabil
