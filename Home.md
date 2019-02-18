@@ -160,7 +160,7 @@ Afișare
 
 ### Expresii matematice
 
-Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul LaTeX. Nu în mod direct, deoarece GitHub nu are (încă) suport direct pentru sintaxa LaTeX. Ecuațiile și formulele vor fi în format svg. Generarea acestora se va realiza cu ajutorul [https://www.codecogs.com/latex/eqneditor.php](https://www.codecogs.com/latex/eqneditor.php). Se salveaza în format svg și se plasează în folderul equations
+Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul LaTeX. Nu în mod direct, deoarece GitHub nu are (încă) suport direct pentru sintaxa LaTeX. Ecuațiile și formulele vor fi în format svg. Generarea acestora se va realiza cu ajutorul [https://www.codecogs.com/latex/eqneditor.php](https://www.codecogs.com/latex/eqneditor.php). Se salveaza în format svg și se plasează în folderul equations (referit relativ față de locația documentului)
 
 > Pentru mai multe detalii referitoare la sintaxa LaTeX vezi [1.b Ce este LaTeX](1.b-Ce-este-LaTeX). 
 
@@ -169,7 +169,7 @@ Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul 
 ##### Sintaxa Markdown
 
 ```Markdown
-[MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_6c0c896837fa4f2bb4e69acc0e427c22.svg)
+[MILIAMPERUL(mA)=\frac{1}{1000}A](equations/partea_01/capitolul_01/equ_6c0c896837fa4f2bb4e69acc0e427c22.svg)
 ```
 
 ![MILIAMPERUL(mA)=\frac{1}{1000}A](https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_6c0c896837fa4f2bb4e69acc0e427c22.svg)
@@ -178,7 +178,7 @@ Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul 
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/equations/partea_01/capitolul_01/equ_2a4b775f09a3415289fb5a1acf511126.svg" alt="Z=\sqrt{R^{2}+\left ( L_{\omega}-\frac{1}{C_{\omega}} \right )^{2}}" />
+ <img src="equations/partea_01/capitolul_01/equ_2a4b775f09a3415289fb5a1acf511126.svg" alt="Z=\sqrt{R^{2}+\left ( L_{\omega}-\frac{1}{C_{\omega}} \right )^{2}}" />
 </p>
 ```
 
@@ -190,7 +190,7 @@ Pentru ecuații, formule, expresii matematice în general, vom utiliza limbajul 
 
 ### Reprezentări 2D
 
-Schemele sau diagramele vor fi, în final, în format vectorial svg. În funcție de tipul elementelor grafice, se pot folosi:
+Schemele sau diagramele vor fi, în final, în format vectorial svg. Fișierele se plasează în directorul **drawings** (referit relativ față de locația documentului). În funcție de tipul elementelor grafice, se pot folosi:
 
 - Inkskape - desenare generală [https://inkscape.org/](https://inkscape.org/).
 - Fritzing - prototipuri electronice [http://fritzing.org/home/](http://fritzing.org/home/)
@@ -202,7 +202,7 @@ Schemele sau diagramele vor fi, în final, în format vectorial svg. În funcți
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/drawings/partea_01/capitolul_01/fig_0001.svg" alt="capitol 1 figura 1" />
+ <img src="drawings/partea_01/capitolul_01/fig_0001.svg" alt="capitol 1 figura 1" />
 </p>
 <p align="center">
  <i>Fig. 1</i>
@@ -218,7 +218,7 @@ Schemele sau diagramele vor fi, în final, în format vectorial svg. În funcți
 
 ### Reprezentări 3D
 
-Imaginile cu echipamente 3D vor fi desenate în FreeCAD, o aplicație CAD open source ([https://www.freecadweb.org/](https://www.freecadweb.org/)). Se va exporta o proiecție izometrică în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
+Imaginile cu echipamente 3D vor fi desenate în FreeCAD, o aplicație CAD open source ([https://www.freecadweb.org/](https://www.freecadweb.org/)). Se va exporta o proiecție izometrică (care va respecta regulile de formatare ale reprezentărilor 2D) în format svg. Sursele 3D, în cazul în care au dimensiuni peste 10MB, pot fi publicate pe [https://grabcad.com](https://grabcad.com/library/nano-shield-expansion-board-for-arduino-nano-1).
 
 > Vezi și [3.-Cum-fac#reprezentări-3d-ansambluri-subansambluri-repere-etc](3.-Cum-fac#reprezent%C4%83ri-3d-ansambluri-subansambluri-repere-etc)
 
@@ -226,7 +226,7 @@ Imaginile cu echipamente 3D vor fi desenate în FreeCAD, o aplicație CAD open s
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/drawings/partea_01/capitolul_01/fig_0004.svg" alt="capitol 1 figura 4" />
+ <img src="drawings/partea_01/capitolul_01/fig_0004.svg" alt="capitol 1 figura 4" />
 </p>
 <p align="center">
  <i>Fig. 4</i>
@@ -242,7 +242,7 @@ Imaginile cu echipamente 3D vor fi desenate în FreeCAD, o aplicație CAD open s
 
 ### Imagini foto sau desene cu conținut non-vectorizabil
 
-Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite logic cu tag img, iar plasarea fizică va fi în folderul output/images
+Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite logic cu tag img, iar plasarea fizică va fi în folderul images (referit relativ față de locația documentului)
 
 > Vezi și [3.-Cum-fac#imagini-foto-sau-desene-cu-conținut-non-vectorizabil](3.-Cum-fac#imagini-foto-sau-desene-cu-con%C8%9Binut-non-vectorizabil)
 
@@ -250,7 +250,7 @@ Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite
 
 ```html
 <p align="center">
- <img src="https://github.com/matei-tm/manualul-radioamatorului/blob/master/output/images/partea_01/capitolul_01/fig_0004.png" alt="capitol 1 figura 1" />
+ <img src="images/partea_01/capitolul_01/fig_0004.png" alt="capitol 1 figura 1" />
 </p>
 <p align="center">
  <i>Fig. 4</i>
@@ -266,8 +266,9 @@ Toate imaginile non-vectorizabile vor fi în format png. Acestea vor fi referite
 
 # Cerințe preliminare
 
-Dacă vrei să ne ajuți, vezi mai departe
+Dacă vrei să ne ajuți, vezi mai departe:
 
 - [1.a-Ce-este-Markdown](1.a-Ce-este-Markdown)
 - [1.b-Ce-este-LaTeX](1.b-Ce-este-LaTeX)
 - [1.c-Ce-unelte-folosesc](1.c-Ce-unelte-folosesc)
+- [1.d-Organizarea-proiectului](1.d-Organizarea-proiectului)
